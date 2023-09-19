@@ -1,3 +1,3 @@
-Welcome to the PyBic wiki!
+# Welcome to the PyBic wiki!
 
 Check back soon for documentation...
